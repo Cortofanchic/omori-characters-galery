@@ -1,0 +1,22 @@
+/* Components */
+.about-card {
+  background: var(--ws-white);
+  border: 3px solid var(--ws-black);
+  padding: 24px;
+  margin-bottom: 22px;
+  box-shadow: 5px 5px 0 var(--ws-black);
+}
+
+.about-card__title {
+  margin-bottom: 8px;
+}
+
+.about-card__text {
+  margin-bottom: 14px;
+}
+
+.about-card__themes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}

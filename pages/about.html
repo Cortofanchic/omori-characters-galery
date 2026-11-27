@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OMORI Gallery — О проекте</title>
+  <script>
+    document.documentElement.setAttribute("data-theme", localStorage.getItem("omori_theme") || "light");
+  </script>
+  <link rel="stylesheet" href="../css/default.css" />
+  <link rel="stylesheet" href="../css/about.css" />
+</head>
+<body>
+  <script src="../js/nav.js"></script>
+  <main class="o-main">
+    <h1 class="page-title">О нашем фан-альбоме</h1>
+
+    <section class="about-card">
+      <h2 class="about-card__title">Зачем создан этот сайт?</h2>
+      <p>
+        Мир <strong>OMORI</strong> наполнен десятками очаровательных, странных и запоминающихся персонажей — от отважных детей с площадки в <em>Vast Forest</em> до загадочных существ в <em>Black Space</em>. Мы собрали их всех в одном месте в виде скетчбука Омори.
+      </p>
+    </section>
+
+    <section class="about-card">
+      <h2 class="about-card__title">Оформление пространства</h2>
+      <p class="about-card__text">
+        Выбери, в какой комнате ты хочешь просматривать скетчбук: в светлом <strong>WHITE SPACE</strong> или в тёмном <strong>BLACK SPACE</strong>.
+      </p>
+      <div class="about-card__themes">
+        <button type="button" id="theme-btn-light" class="btn">
+          ☀ Светлая тема (WHITE SPACE)
+        </button>
+        <button type="button" id="theme-btn-dark" class="btn">
+          ☾ Тёмная тема (BLACK SPACE)
+        </button>
+      </div>
+    </section>
+
+    <section class="about-card">
+      <h2 class="about-card__title">Наш Telegram</h2>
+      <p class="about-card__text">
+        Следить за пополнением коллекции спрайтов, новыми локациями и обновлениями альбома можно и на сайте, а если обнаружите проблему, пишите в Telegram:
+      </p>
+      <a href="https://t.me" id="about-tg-link" target="_blank" rel="noopener noreferrer" class="btn">
+        ✈ Перейти в Telegram
+      </a>
+    </section>
+  </main>
+  <script src="../js/config.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OMORI Gallery — Все персонажи</title>
+  <script>
+    document.documentElement.setAttribute("data-theme", localStorage.getItem("omori_theme") || "light");
+  </script>
+  <link rel="stylesheet" href="../css/default.css" />
+  <link rel="stylesheet" href="../css/all_characters.css" />
+</head>
+<body>
+  <script src="../js/nav.js"></script>
+  <main class="o-main">
+    <h1 class="page-title">Все персонажи альбома</h1>
+
+    <section class="filter-bar" aria-label="Поиск и фильтрация персонажей">
+      <input
+        type="search"
+        id="char-search"
+        class="filter-bar__input"
+        placeholder="Поиск по имени или локации..."
+        aria-label="Поиск по имени или локации"
+      />
+      <div class="filter-bar__tabs">
+        <button type="button" class="filter-bar__tab filter-bar__tab--active" data-world="all">Все миры</button>
+        <button type="button" class="filter-bar__tab" data-world="headspace">Headspace</button>
+        <button type="button" class="filter-bar__tab" data-world="farawayTown">Faraway Town</button>
+        <button type="button" class="filter-bar__tab" data-world="blackSpace">Black Space</button>
+      </div>
+    </section>
+
+    <div id="results-counter" class="results-counter"></div>
+    <section id="all-chars-grid" class="o-grid-cards"></section>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/assets_manifest.js"></script>
+  <script src="../js/characters.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/config.js"></script>
+</body>
+</html>

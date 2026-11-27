@@ -1,0 +1,79 @@
+/* Components */
+.world-section {
+  background: var(--ws-white);
+  border: 3px solid var(--ws-black);
+  padding: 22px;
+  margin-bottom: 28px;
+  box-shadow: 6px 6px 0 var(--ws-black);
+}
+
+.world-section__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px dashed var(--ws-black);
+  padding-bottom: 10px;
+  margin-bottom: 18px;
+}
+
+.world-section__title {
+  font-size: 36px;
+}
+
+.world-section__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.world-section__map {
+  width: 100%;
+  max-height: 280px;
+  border: 2px solid var(--ws-black);
+  margin-bottom: 20px;
+  overflow: hidden;
+  background: var(--ws-offwhite);
+  box-shadow: 4px 4px 0 var(--ws-black);
+}
+
+.world-section__map-img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.region-card {
+  background: var(--ws-white);
+  border: 2px solid var(--ws-black);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 3px 3px 0 var(--ws-black);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.region-card:hover {
+  transform: translate(-2px, -3px);
+  box-shadow: 5px 5px 0 var(--ws-black);
+}
+
+.region-card__title {
+  font-size: 23px;
+  margin-bottom: 6px;
+}
+
+.region-card__desc {
+  color: var(--ws-gray);
+  font-size: 17px;
+}
+
+.region-card__badge {
+  align-self: flex-start;
+  margin-top: 10px;
+  background: var(--ws-black);
+  color: var(--ws-white);
+  padding: 2px 10px;
+  font-size: 19px;
+}

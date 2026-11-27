@@ -1,0 +1,103 @@
+/* Components */
+.hero {
+  background: var(--ws-white);
+  border: 3px solid var(--ws-black);
+  padding: 32px;
+  box-shadow: 8px 8px 0 var(--ws-black);
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 28px;
+  align-items: center;
+  margin-bottom: 44px;
+}
+
+.hero__badge {
+  display: inline-block;
+  background: var(--ws-black);
+  color: var(--ws-white);
+  font-size: 20px;
+  padding: 2px 12px;
+  margin-bottom: 12px;
+}
+
+.hero__title {
+  font-size: 54px;
+  line-height: 1.05;
+  margin-bottom: 14px;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.hero__doodle {
+  background: var(--ws-white);
+  border: 3px dashed var(--ws-black);
+  padding: 20px;
+  text-align: center;
+}
+
+.hero__sprite {
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+.hero__bubble {
+  font-size: 25px;
+  background: var(--ws-black);
+  color: var(--ws-white);
+  padding: 6px 14px;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.hero__caption {
+  color: var(--ws-gray);
+  font-size: 18px;
+}
+
+.worlds-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  margin-bottom: 44px;
+}
+
+.world-card {
+  background: var(--ws-white);
+  border: 3px solid var(--ws-black);
+  padding: 22px;
+  box-shadow: 5px 5px 0 var(--ws-black);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.world-card:hover {
+  transform: translate(-3px, -4px);
+  box-shadow: 7px 7px 0 var(--ws-black);
+}
+
+.world-card__title {
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+.world-card__count {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 20px;
+  background: var(--ws-black);
+  color: var(--ws-white);
+  padding: 2px 10px;
+}
+
+/* Utilities */
+@media (max-width: 780px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+}

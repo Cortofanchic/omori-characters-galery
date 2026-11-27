@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WHITE SPACE — Галерея персонажей OMORI</title>
+  <script>
+    document.documentElement.setAttribute("data-theme", localStorage.getItem("omori_theme") || "light");
+  </script>
+  <link rel="stylesheet" href="../css/default.css" />
+  <link rel="stylesheet" href="../css/index.css" />
+</head>
+<body>
+  <script src="../js/nav.js"></script>
+  <main class="o-main">
+    <section class="hero">
+      <div>
+        <span class="hero__badge">✦ WHITE SPACE • СКЕТЧБУК ОМОРИ</span>
+        <h1 class="hero__title">Галерея персонажей OMORI</h1>
+        <p>
+          Белая комната без стен. На полу лежат <strong>скетчбук</strong>, <strong>ноутбук</strong> и коробка салфеток. Открой альбом или белую дверь, чтобы увидеть всех жителей <strong>Headspace</strong>, <strong>Faraway Town</strong> и <strong>Black Space</strong>.
+        </p>
+        <div class="hero__actions">
+          <a href="all_characters.html" class="btn">Открыть скетчбук</a>
+          <a href="catalog.html" class="btn">Открыть белую дверь</a>
+        </div>
+      </div>
+
+      <div class="hero__doodle" id="mewo-hero-box">
+        <div class="hero__bubble">Mewo? (Ждёшь чего-то?)</div>
+        <p class="hero__caption">
+          «В этом скетчбуке записан каждый друг, крот-росток и тень.»
+        </p>
+      </div>
+    </section>
+
+    <h2 class="page-title">Три измерения</h2>
+    <div id="worlds-preview" class="worlds-grid"></div>
+
+    <h2 class="page-title">Страницы скетчбука</h2>
+    <div id="featured-characters" class="o-grid-cards"></div>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/assets_manifest.js"></script>
+  <script src="../js/characters.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/config.js"></script>
+</body>
+</html>

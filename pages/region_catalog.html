@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OMORI Gallery — Локация</title>
+  <script>
+    document.documentElement.setAttribute("data-theme", localStorage.getItem("omori_theme") || "light");
+  </script>
+  <link rel="stylesheet" href="../css/default.css" />
+  <link rel="stylesheet" href="../css/catalog.css" />
+</head>
+<body>
+  <script src="../js/nav.js"></script>
+  <main class="o-main">
+    <div style="margin-bottom: 18px;">
+      <a href="catalog.html" class="btn btn--sm">← Назад к мирам</a>
+    </div>
+
+    <h1 id="region-title" class="page-title">Локация</h1>
+    <p id="region-subtitle" style="margin-bottom: 24px; color: var(--ws-gray);"></p>
+
+    <section id="region-chars-grid" class="o-grid-cards"></section>
+  </main>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/assets_manifest.js"></script>
+  <script src="../js/characters.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/config.js"></script>
+</body>
+</html>
